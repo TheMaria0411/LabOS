@@ -1,7 +1,5 @@
 #include <stdio.h>
-
-float sin_integral(float a, float b, float h);
-float e(int x);
+#include "library.h"
 
 int main(void) {
     int func;
