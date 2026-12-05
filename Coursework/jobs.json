@@ -1,0 +1,11 @@
+{
+    "max_parallel": 3,
+    "jobs": [
+        {"id": "0", "command": "sleep 2", "deps": [], "barrier": "B1"},
+        {"id": "1", "command": "sleep 3", "deps": [], "barrier": "B1"},
+        {"id": "2", "command": "echo Job 2", "deps": [], "barrier": null},
+        {"id": "3", "command": "echo Job 3", "deps": [0, 1], "barrier": null },
+        {"id": "4", "command": "echo Job 4", "deps": [2], "barrier": null},
+        {"id": "5", "command": "echo Job 5", "deps": [3, 4], "barrier": null}
+    ]
+}
